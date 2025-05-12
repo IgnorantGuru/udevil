@@ -10,6 +10,9 @@
 // glib
 #include <glib.h>
 
+// POSIX
+#include <sys/stat.h>
+
 // udev
 #include <libudev.h>
 #include <fcntl.h>
