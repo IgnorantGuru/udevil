@@ -7,6 +7,10 @@
 #include <string.h>
 #include <limits.h>
 
+// added this library due to an error when running install script
+#include <sys/stat.h>
+
+
 // glib
 #include <glib.h>
 
